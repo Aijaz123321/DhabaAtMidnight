@@ -1,0 +1,862 @@
+{
+  "g01": {
+    "name": "Bashir",
+    "voice_description": "stocky truck driver in his fifties, gravelly and warm",
+    "lines": {
+      "greet": {
+        "file": "g01_greet.mp3",
+        "text": "Assalam-o-alaikum, friend. I am Bashir, and my painted truck outside has carried me from Karachi toward the northern mountains more times than I can count."
+      },
+      "tea_love": {
+        "file": "g01_tea_love.mp3",
+        "text": "Ah, now that is a proper cup! Strong, hot, and honest, just like the road at dawn. You have made an old driver very happy."
+      },
+      "tea_ok": {
+        "file": "g01_tea_ok.mp3",
+        "text": "Thank you, thank you. It will keep my eyes open, and on this highway, that is no small gift."
+      },
+      "story1": {
+        "file": "g01_story1.mp3",
+        "text": "One winter night, halfway up the Karakoram Highway, a stubborn goat stood in the middle of the road and refused to move. I honked, I pleaded, I even offered her my last biscuit. She only blinked at me like a queen."
+      },
+      "story2": {
+        "file": "g01_story2.mp3",
+        "text": "Then I heard rocks tumbling somewhere above us in the dark. That goat had heard the landslide before I did, and she had planted herself there to stop my truck. A minute later, stones covered the road where I would have been."
+      },
+      "story3": {
+        "file": "g01_story3.mp3",
+        "text": "So I shared my whole supper with her, and she walked beside my truck until the next village. People laugh when I say a goat saved my life, but I still wave at every goat on that road. A road is only lonely if nobody waves back."
+      },
+      "farewell": {
+        "file": "g01_farewell.mp3",
+        "text": "May your kettle never go cold and your road always bring you home. If you hear a horn at midnight, that will be Bashir waving back."
+      }
+    }
+  },
+  "g02": {
+    "name": "Elena",
+    "voice_description": "woman mountaineer in her thirties, bright and energetic",
+    "lines": {
+      "greet": {
+        "file": "g02_greet.mp3",
+        "text": "Hello, hello! I am Elena, a mountaineer, and I have come down from the Karakoram with frozen toes and a very serious need for hot tea."
+      },
+      "tea_love": {
+        "file": "g02_tea_love.mp3",
+        "text": "Oh, this is perfect! It tastes like sunshine after a storm. My fingers are coming back to life already."
+      },
+      "tea_ok": {
+        "file": "g02_tea_ok.mp3",
+        "text": "Thank you, that helps. Anything warm feels like a small victory after a week in a tent."
+      },
+      "story1": {
+        "file": "g02_story1.mp3",
+        "text": "High above the Hunza valley, our team was trapped by a storm for two days, with wind screaming over the ridge. On the second morning, the clouds opened for exactly one minute, and the whole Karakoram stood there, white and silent and enormous."
+      },
+      "story2": {
+        "file": "g02_story2.mp3",
+        "text": "In that minute, my climbing partner pointed at a tiny ibex standing on a ledge far below us, completely calm. We were terrified, and that little animal was simply having its breakfast in the sky."
+      },
+      "story3": {
+        "file": "g02_story3.mp3",
+        "text": "I laughed so hard my goggles fogged, and somehow the fear left my body. We descended safely that afternoon. The mountains taught me that courage is often just staying calm enough to notice breakfast."
+      },
+      "farewell": {
+        "file": "g02_farewell.mp3",
+        "text": "Thank you for the warmth. May your path be clear, your weather kind, and your view always worth the climb."
+      }
+    }
+  },
+  "g03": {
+    "name": "Sahir",
+    "voice_description": "elderly poet, deep warm and slow",
+    "lines": {
+      "greet": {
+        "file": "g03_greet.mp3",
+        "text": "Peace be upon this little house of light. I am Sahir, an old poet, travelling slowly because verses, like old men, dislike being hurried."
+      },
+      "tea_love": {
+        "file": "g03_tea_love.mp3",
+        "text": "Ah... the steam rises like a line of poetry finding its rhyme. This cup understands me."
+      },
+      "tea_ok": {
+        "file": "g03_tea_ok.mp3",
+        "text": "It is kind of you. Even a simple cup becomes generous when it is offered at midnight."
+      },
+      "story1": {
+        "file": "g03_story1.mp3",
+        "text": "When I was young, I wrote a poem for a girl who sold marigolds near the old city gate. I was too shy to give it to her, so I folded it into my notebook and carried it for forty years."
+      },
+      "story2": {
+        "file": "g03_story2.mp3",
+        "text": "Last spring, I returned to that gate and found her daughter selling marigolds in the same place. I read her the poem, and she laughed and said her mother had waited a whole summer for that shy boy."
+      },
+      "story3": {
+        "file": "g03_story3.mp3",
+        "text": "So now I give my poems away the same day I write them. A verse kept in a drawer is only ink, but a verse given away becomes a road between two hearts. Do not wait forty years to say a kind thing."
+      },
+      "farewell": {
+        "file": "g03_farewell.mp3",
+        "text": "May your nights be gentle and your words find the hearts they were meant for. I leave you a blessing, and I take your warmth with me."
+      }
+    }
+  },
+  "g04": {
+    "name": "Hina",
+    "voice_description": "young woman student, bright and high",
+    "lines": {
+      "greet": {
+        "file": "g04_greet.mp3",
+        "text": "Hi, sorry, is it too late for tea? I am Hina, a student, and my exam is tomorrow morning and my brain has officially left the building."
+      },
+      "tea_love": {
+        "file": "g04_tea_love.mp3",
+        "text": "Oh my God, this is exactly what I needed. I can feel my notes rearranging themselves in my head. Thank you!"
+      },
+      "tea_ok": {
+        "file": "g04_tea_ok.mp3",
+        "text": "Thanks, really. Warm tea and a quiet corner might be enough to save me tonight."
+      },
+      "story1": {
+        "file": "g04_story1.mp3",
+        "text": "Last year I studied all night for my physics exam and fell asleep on the bus, waking up three stops past my university. I ran the whole way back in my slippers, holding my admit card like a flag."
+      },
+      "story2": {
+        "file": "g04_story2.mp3",
+        "text": "I arrived ten minutes late, and the invigilator just smiled and said his daughter had done the same thing. Then the first question on the paper was the exact one I had been dreaming about on the bus."
+      },
+      "story3": {
+        "file": "g04_story3.mp3",
+        "text": "I passed with my best marks ever. So now I believe sleep is also a kind of studying, and kindness from strangers is a subject nobody should fail. Tonight I will revise a little, then actually rest."
+      },
+      "farewell": {
+        "file": "g04_farewell.mp3",
+        "text": "Wish me luck for tomorrow! And thank you, your tea did more than my whole textbook tonight."
+      }
+    }
+  },
+  "g05": {
+    "name": "Gul Khan",
+    "voice_description": "lean shepherd, husky and deep",
+    "lines": {
+      "greet": {
+        "file": "g05_greet.mp3",
+        "text": "Salaam. I am Gul Khan, a shepherd from the high pastures. My flock is resting nearby, and I smelled your fire from the hillside."
+      },
+      "tea_love": {
+        "file": "g05_tea_love.mp3",
+        "text": "Mmm. Strong and smoky, the way tea should taste under open sky. You brew like a mountain person."
+      },
+      "tea_ok": {
+        "file": "g05_tea_ok.mp3",
+        "text": "It is good of you to share. On the mountain, we never refuse a warm cup."
+      },
+      "story1": {
+        "file": "g05_story1.mp3",
+        "text": "One autumn, a lamb wandered away from my flock as fog swallowed the pasture. I searched until my lantern died, calling into white nothing, and heard only my own voice coming back to me."
+      },
+      "story2": {
+        "file": "g05_story2.mp3",
+        "text": "At dawn I found her asleep inside a hollow tree, with my old sheepdog curled around her like a blanket. That dog had left the flock in the night and stayed with her through the cold."
+      },
+      "story3": {
+        "file": "g05_story3.mp3",
+        "text": "People ask me why I talk to my animals. I tell them, because they answer, just not with words. Loyalty does not need a language, my friend. It only needs a warm place to wait."
+      },
+      "farewell": {
+        "file": "g05_farewell.mp3",
+        "text": "May your flock, whatever it is, always find its way home. I will think of this fire when the wind turns cold."
+      }
+    }
+  },
+  "g06": {
+    "name": "Sister Mariam",
+    "voice_description": "night-shift nurse, warm and friendly",
+    "lines": {
+      "greet": {
+        "file": "g06_greet.mp3",
+        "text": "Hello, dear. I am Sister Mariam, a nurse on the night shift. I have just come from the hospital, and your light looked like a small promise."
+      },
+      "tea_love": {
+        "file": "g06_tea_love.mp3",
+        "text": "Oh, this is lovely. My hands have held so many worries tonight, and this cup is the first warm thing that asks nothing of me."
+      },
+      "tea_ok": {
+        "file": "g06_tea_ok.mp3",
+        "text": "Thank you, that is kind. A nurse learns to be grateful for any small pause."
+      },
+      "story1": {
+        "file": "g06_story1.mp3",
+        "text": "There is an old patient on my ward who refuses his medicine unless someone sits with him for five minutes first. The young doctors call him difficult, but I know he is simply lonely in a way medicine cannot reach."
+      },
+      "story2": {
+        "file": "g06_story2.mp3",
+        "text": "One night he told me he had been a schoolteacher for fifty years, and silence felt like an empty classroom. So now the night staff take turns reading him the newspaper headlines, very dramatically, like news anchors."
+      },
+      "story3": {
+        "file": "g06_story3.mp3",
+        "text": "He takes every tablet now, and he corrects our pronunciation like a proper teacher. Healing, I have learned, is half medicine and half being treated like a person who still matters."
+      },
+      "farewell": {
+        "file": "g06_farewell.mp3",
+        "text": "Take care of yourself the way you take care of strangers. And if you ever need a nurse, I hope she brings you tea like this."
+      }
+    }
+  },
+  "g07": {
+    "name": "Dada Ghulam",
+    "voice_description": "old fisherman, deep and calm",
+    "lines": {
+      "greet": {
+        "file": "g07_greet.mp3",
+        "text": "Salaam, beta. I am Dada Ghulam, a fisherman from the coast near Karachi. The sea gave me the night off, so I came inland to borrow some quiet."
+      },
+      "tea_love": {
+        "file": "g07_tea_love.mp3",
+        "text": "Ah, that warms an old sailor right down to his bones. The sea is generous, but she never makes tea this good."
+      },
+      "tea_ok": {
+        "file": "g07_tea_ok.mp3",
+        "text": "Thank you. A fisherman accepts what the tide brings, and tonight it brought me here."
+      },
+      "story1": {
+        "file": "g07_story1.mp3",
+        "text": "Forty years ago, my boat lost its engine far from shore, and the current carried us toward the mangroves in the dark. We had no lamp, only the sound of water and my brother singing to keep us brave."
+      },
+      "story2": {
+        "file": "g07_story2.mp3",
+        "text": "Then we saw a line of tiny lights moving along the creek, fishermen returning home, each boat following the next. We rowed toward those lights for two hours, and not one of them left us behind."
+      },
+      "story3": {
+        "file": "g07_story3.mp3",
+        "text": "That is the law of the coast, beta. Nobody sails home alone if others can help it. Your dhaba is a lighthouse too, whether you know it or not. Keep your light on for people."
+      },
+      "farewell": {
+        "file": "g07_farewell.mp3",
+        "text": "May your nets always come up full and your storms always pass beside you, never through you. Allah hafiz."
+      }
+    }
+  },
+  "g08": {
+    "name": "Raja",
+    "voice_description": "bus conductor in his twenties, bouncy and friendly",
+    "lines": {
+      "greet": {
+        "file": "g08_greet.mp3",
+        "text": "Ticket, ticket, just joking! I am Raja, bus conductor, fastest coin-counter on this whole highway. One tea, please, before my driver remembers I exist."
+      },
+      "tea_love": {
+        "file": "g08_tea_love.mp3",
+        "text": "Wah! This cup has more energy than my whole bus at rush hour. I could collect fares from here to Lahore!"
+      },
+      "tea_ok": {
+        "file": "g08_tea_ok.mp3",
+        "text": "Not bad, not bad. It will do until the next stop, and with my driver, the next stop is always a surprise."
+      },
+      "story1": {
+        "file": "g08_story1.mp3",
+        "text": "Once, a lady boarded my bus holding a live chicken, a wedding cake, and a small boy, all at the same time. She looked at me and said, Raja, today you are my fourth pair of hands."
+      },
+      "story2": {
+        "file": "g08_story2.mp3",
+        "text": "So I held the cake on my head, the chicken under one arm, and the boy counted my coins wrong for an hour. When she got off, the whole bus applauded like we had won a cricket match."
+      },
+      "story3": {
+        "file": "g08_story3.mp3",
+        "text": "She left me a slice of that cake, and honestly, it was the best salary I ever earned. A bus is just a village on wheels, friend. Everybody arrives as strangers and leaves as relatives."
+      },
+      "farewell": {
+        "file": "g08_farewell.mp3",
+        "text": "Next stop, dawn! Thank you for the tea. If you ever ride my bus, your seat is free and the chicken rides with you."
+      }
+    }
+  },
+  "g09": {
+    "name": "Shera",
+    "voice_description": "wedding dhol drummer, loud raspy and joyful",
+    "lines": {
+      "greet": {
+        "file": "g09_greet.mp3",
+        "text": "Oye! I am Shera, king of the dhol drum! I have played three weddings this week and my arms are still dancing. Tea, please, before I start drumming on your tables!"
+      },
+      "tea_love": {
+        "file": "g09_tea_love.mp3",
+        "text": "HA! This cup hits like a perfect beat! My whole chest is vibrating. You brew with rhythm, my friend!"
+      },
+      "tea_ok": {
+        "file": "g09_tea_ok.mp3",
+        "text": "Good, good. A drummer needs fuel, and this will keep the beat alive till sunrise."
+      },
+      "story1": {
+        "file": "g09_story1.mp3",
+        "text": "At one wedding in Punjab, the electricity failed right in the middle of the celebration, and two hundred guests stood in total darkness. The bride's grandmother grabbed my drumstick and said, Shera, now you are the generator."
+      },
+      "story2": {
+        "file": "g09_story2.mp3",
+        "text": "So I played louder, and people lit their phone torches and danced around me like fireflies with bangles. The groom's uncle, who had not danced in thirty years, danced so hard his turban fell into the rice."
+      },
+      "story3": {
+        "file": "g09_story3.mp3",
+        "text": "When the lights returned, nobody wanted them. That night taught me music is not decoration, it is the electricity people carry inside themselves. My dhol just reminds them where the switch is."
+      },
+      "farewell": {
+        "file": "g09_farewell.mp3",
+        "text": "May your life always find its beat! And when you celebrate, call Shera. First song is free, second song also free, I am terrible at business!"
+      }
+    }
+  },
+  "g10": {
+    "name": "Bilal",
+    "voice_description": "teenage street cricketer, bright and young",
+    "lines": {
+      "greet": {
+        "file": "g10_greet.mp3",
+        "text": "Assalam-o-alaikum! I am Bilal. I play street cricket every evening, and today I finally hit a six over the water tank, so I am celebrating with tea."
+      },
+      "tea_love": {
+        "file": "g10_tea_love.mp3",
+        "text": "Yes! This tastes like victory. If champions drink tea like this, I understand everything now."
+      },
+      "tea_ok": {
+        "file": "g10_tea_ok.mp3",
+        "text": "Thanks! Coach says hydration is important, though I think he meant water. Tea is better anyway."
+      },
+      "story1": {
+        "file": "g10_story1.mp3",
+        "text": "Our street team had one good bat, and it belonged to a boy who moved away to another city. For a month we played with a plank of wood, and every shot sounded like a door closing."
+      },
+      "story2": {
+        "file": "g10_story2.mp3",
+        "text": "Then one evening, a parcel arrived for our whole street. Inside was that same bat, with a note saying, keep the innings going without me. We painted his name on the handle in gold marker."
+      },
+      "story3": {
+        "file": "g10_story3.mp3",
+        "text": "Now whoever bats with it plays a little braver, like our friend is standing behind them. That is the secret of cricket, I think. You are never really batting alone, even when the crease is empty."
+      },
+      "farewell": {
+        "file": "g10_farewell.mp3",
+        "text": "Next time I hit a six, I will point my bat toward your dhaba. Thanks for the tea, champion's fuel!"
+      }
+    }
+  },
+  "g11": {
+    "name": "Ustad Rangrez",
+    "voice_description": "truck painter in his sixties, resonant",
+    "lines": {
+      "greet": {
+        "file": "g11_greet.mp3",
+        "text": "Salaam. I am Ustad Rangrez. For forty years I have painted peacocks, roses, and rivers onto trucks, so that even a highway can carry a garden."
+      },
+      "tea_love": {
+        "file": "g11_tea_love.mp3",
+        "text": "Ah, the colour of this tea is perfect, deep amber, like late sunlight on a freshly painted panel. Beautiful."
+      },
+      "tea_ok": {
+        "file": "g11_tea_ok.mp3",
+        "text": "Thank you. A painter learns patience from watching paint dry, and tea helps the waiting."
+      },
+      "story1": {
+        "file": "g11_story1.mp3",
+        "text": "A young driver once asked me to paint his truck with only one thing, a small house with a light in the window. No peacocks, no roses, nothing grand. Just that little house on both doors."
+      },
+      "story2": {
+        "file": "g11_story2.mp3",
+        "text": "He told me he drives eleven months a year, and the painted house reminds him what the driving is for. When his daughter was born, he came back and asked me to add a tiny second light beside the first."
+      },
+      "story3": {
+        "file": "g11_story3.mp3",
+        "text": "People call truck art decoration, but I know better. Every painted flower is a letter home that never needs posting. We paint what we miss, so the road cannot take it from us."
+      },
+      "farewell": {
+        "file": "g11_farewell.mp3",
+        "text": "May your walls always have colour and your windows always have light. I would paint this dhaba for free, and that is my highest price."
+      }
+    }
+  },
+  "g12": {
+    "name": "Nani",
+    "voice_description": "grandmother storyteller, deep and reassuring",
+    "lines": {
+      "greet": {
+        "file": "g12_greet.mp3",
+        "text": "Come, come, sit near the fire, child. I am Nani, everybody's grandmother. I have walked a long way tonight, and my stories walked with me."
+      },
+      "tea_love": {
+        "file": "g12_tea_love.mp3",
+        "text": "Mmm, just like I make it at home. You have a good hand, child. A good hand makes a good home."
+      },
+      "tea_ok": {
+        "file": "g12_tea_ok.mp3",
+        "text": "Thank you, beta. At my age, warmth is warmth, and kindness is always sweet enough."
+      },
+      "story1": {
+        "file": "g12_story1.mp3",
+        "text": "Once there was a clever little sparrow who lived beside a great river, and every winter she watched the big birds fly away to warm lands. Her wings were too small for such a journey, so she stayed and shivered."
+      },
+      "story2": {
+        "file": "g12_story2.mp3",
+        "text": "But the sparrow learned every hollow tree and every kind windowsill along the river, and she shared her map with all the small birds. That winter, not one of them went hungry, because the smallest knew the way best."
+      },
+      "story3": {
+        "file": "g12_story3.mp3",
+        "text": "And when spring returned, the great birds asked her how she survived. She said, I did not fly far, I simply knew my home deeply. Remember that, child. Knowing your small place well is its own kind of greatness."
+      },
+      "farewell": {
+        "file": "g12_farewell.mp3",
+        "text": "May your house always have one extra cup for a traveller. Sleep well when the sun comes, and dream of sparrows."
+      }
+    }
+  },
+  "g13": {
+    "name": "Faqir",
+    "voice_description": "travelling folk singer, gentle and friendly",
+    "lines": {
+      "greet": {
+        "file": "g13_greet.mp3",
+        "text": "Peace upon you, friend. I am Faqir, a singer who owns one instrument, two shirts, and a hundred roads. Your fire called me in."
+      },
+      "tea_love": {
+        "file": "g13_tea_love.mp3",
+        "text": "Ah, this cup sings in a warm key. I shall have to write it a verse before I leave."
+      },
+      "tea_ok": {
+        "file": "g13_tea_ok.mp3",
+        "text": "Thank you. A travelling singer is grateful for every roof, and every cup beneath it."
+      },
+      "story1": {
+        "file": "g13_story1.mp3",
+        "text": "In a village in Sindh, an old farmer asked me to sing the song his late wife used to hum while kneading dough. I did not know it, so he hummed three notes, and his grandchildren hummed three more."
+      },
+      "story2": {
+        "file": "g13_story2.mp3",
+        "text": "By the end of the evening, the whole family had rebuilt her song from pieces of memory, like mending a quilt. We sang it together under his courtyard tree, and he wept and laughed at the same time."
+      },
+      "story3": {
+        "file": "g13_story3.mp3",
+        "text": "That night I understood my trade. I do not carry songs from place to place. I carry the thread, and each village already holds its own cloth. Music is just remembering, out loud, together."
+      },
+      "farewell": {
+        "file": "g13_farewell.mp3",
+        "text": "May a song always find you when words cannot. I will leave one hanging in your doorway, for the next traveller."
+      }
+    }
+  },
+  "g14": {
+    "name": "Chef Baqar",
+    "voice_description": "round jolly cook, warm and rounded",
+    "lines": {
+      "greet": {
+        "file": "g14_greet.mp3",
+        "text": "Hello, hello! I am Chef Baqar, and I have cooked for weddings, hotels, and one very demanding goat. Tonight, somebody else makes the tea, and that somebody is you!"
+      },
+      "tea_love": {
+        "file": "g14_tea_love.mp3",
+        "text": "Oh, wonderful! Balanced, fragrant, generous. If I served this in my kitchen, I would take a bow, so please, take one for me."
+      },
+      "tea_ok": {
+        "file": "g14_tea_ok.mp3",
+        "text": "Hmm, honest tea. Not every dish must be a feast, and a cook respects a simple cup made with care."
+      },
+      "story1": {
+        "file": "g14_story1.mp3",
+        "text": "Once I cooked biryani for four hundred wedding guests, and halfway through, my assistant dropped the entire pot of saffron milk. Four hundred people, and my beautiful golden rice was about to become plain and pale."
+      },
+      "story2": {
+        "file": "g14_story2.mp3",
+        "text": "So I sent boys running to every shop in the bazaar for marigold petals and turmeric, and we coloured that rice like a sunset. The guests said it was the most beautiful biryani they had ever seen."
+      },
+      "story3": {
+        "file": "g14_story3.mp3",
+        "text": "Nobody knew about the accident except my assistant, who still calls me the sunset chef. Cooking taught me this: a mistake is only a recipe you have not invented yet. Add colour, add courage, serve hot."
+      },
+      "farewell": {
+        "file": "g14_farewell.mp3",
+        "text": "May your pots never boil dry and your guests always ask for seconds. Come to my kitchen someday, I will feed you like family."
+      }
+    }
+  },
+  "g15": {
+    "name": "Zaman",
+    "voice_description": "rickshaw driver, relaxed and wry",
+    "lines": {
+      "greet": {
+        "file": "g15_greet.mp3",
+        "text": "Salaam, boss. I am Zaman, rickshaw driver, philosopher of traffic jams. My rickshaw is resting outside, so naturally I must rest too."
+      },
+      "tea_love": {
+        "file": "g15_tea_love.mp3",
+        "text": "Now this is first class. In my rickshaw, this tea would cost extra, and I never charge extra for anything."
+      },
+      "tea_ok": {
+        "file": "g15_tea_ok.mp3",
+        "text": "Fine, fine. In this city you learn to accept the traffic and the tea exactly as they arrive."
+      },
+      "story1": {
+        "file": "g15_story1.mp3",
+        "text": "One rainy evening, a businessman in a suit jumped into my rickshaw and begged me to reach the station in ten minutes. The roads were flooded, the horns were screaming, and he kept checking his watch like it owed him money."
+      },
+      "story2": {
+        "file": "g15_story2.mp3",
+        "text": "Halfway there, his phone died, and suddenly he had nothing to stare at. He started watching the rain, then laughing at a boy splashing through puddles. He missed his train by four minutes, and he did not even mind."
+      },
+      "story3": {
+        "file": "g15_story3.mp3",
+        "text": "He paid me double and said it was the first quiet ten minutes of his year. Boss, my rickshaw is slow, but sometimes slow is exactly the speed a person needs. The city forgets that. I never do."
+      },
+      "farewell": {
+        "file": "g15_farewell.mp3",
+        "text": "May your road be clear and your passengers kind. And if you ever need a ride, Zaman gives friends the long way, free of charge."
+      }
+    }
+  },
+  "g16": {
+    "name": "Farah",
+    "voice_description": "night-shift journalist in her thirties, composed mid-low",
+    "lines": {
+      "greet": {
+        "file": "g16_greet.mp3",
+        "text": "Good evening. I am Farah, a journalist on the night desk. I chase deadlines for a living, so a quiet dhaba at midnight feels like a small rebellion."
+      },
+      "tea_love": {
+        "file": "g16_tea_love.mp3",
+        "text": "This is excellent, genuinely. Strong enough for a night shift and kind enough to remind me I am a person, not a headline machine."
+      },
+      "tea_ok": {
+        "file": "g16_tea_ok.mp3",
+        "text": "Thank you. Journalists run on tea and stubbornness, in roughly equal measure."
+      },
+      "story1": {
+        "file": "g16_story1.mp3",
+        "text": "Last winter I was sent to cover a flooded village, expecting only damage and despair for my report. Instead, I found the schoolteacher running classes from a boat, with children reciting multiplication tables over the water."
+      },
+      "story2": {
+        "file": "g16_story2.mp3",
+        "text": "My editor wanted a story about destruction, but I filed a story about that boat. It became the most shared piece I have ever written, and donations rebuilt their school library within a month."
+      },
+      "story3": {
+        "file": "g16_story3.mp3",
+        "text": "That taught me the real job is not finding the worst thing that happened. It is finding the truest thing. Sometimes the truest thing is a teacher in a boat, refusing to let the water win."
+      },
+      "farewell": {
+        "file": "g16_farewell.mp3",
+        "text": "Thank you for the pause. May your story always be told by someone who stayed long enough to see the whole of it."
+      }
+    }
+  },
+  "g17": {
+    "name": "Noor",
+    "voice_description": "runaway bride, enthusiastic and bright",
+    "lines": {
+      "greet": {
+        "file": "g17_greet.mp3",
+        "text": "Hi! I am Noor, and yes, this is a wedding outfit, and yes, these are running shoes. Long story, short version: the seating chart defeated me, so I escaped for tea."
+      },
+      "tea_love": {
+        "file": "g17_tea_love.mp3",
+        "text": "Oh, this is perfect! Sweet, hot, and nobody is asking me where Uncle should sit. Best cup of my entire wedding week."
+      },
+      "tea_ok": {
+        "file": "g17_tea_ok.mp3",
+        "text": "Thank you! Honestly, any tea that comes without a seating plan is a blessing tonight."
+      },
+      "story1": {
+        "file": "g17_story1.mp3",
+        "text": "My wedding had four hundred guests and a seating chart with more politics than parliament. Two aunties had not spoken since nineteen ninety-eight, and both demanded the table nearest the stage, the food, and the exit."
+      },
+      "story2": {
+        "file": "g17_story2.mp3",
+        "text": "So I made a secret plan. I seated them together with a mountain of biryani between them, and by dessert they were exchanging recipes and crying over old photographs. The great feud ended over extra raita."
+      },
+      "story3": {
+        "file": "g17_story3.mp3",
+        "text": "I still slipped out for an hour, because a bride deserves one quiet cup of tea before the dancing begins. Love is wonderful, but so is sitting down. I will go back soon, shoes and all."
+      },
+      "farewell": {
+        "file": "g17_farewell.mp3",
+        "text": "Wish me luck, and may your celebrations always have good food, forgiving aunties, and a chair with your name on it!"
+      }
+    }
+  },
+  "g18": {
+    "name": "Ranger Imran",
+    "voice_description": "quiet wildlife ranger, businesslike mid-low",
+    "lines": {
+      "greet": {
+        "file": "g18_greet.mp3",
+        "text": "Good evening. I am Ranger Imran. I patrol the northern hills protecting ibex and markhor, and tonight I am off duty and grateful for a warm seat."
+      },
+      "tea_love": {
+        "file": "g18_tea_love.mp3",
+        "text": "This is very good. Clean, strong, no fuss. The mountains would approve of this cup."
+      },
+      "tea_ok": {
+        "file": "g18_tea_ok.mp3",
+        "text": "Thank you. Out on patrol we drink whatever is hot, and we are glad of it."
+      },
+      "story1": {
+        "file": "g18_story1.mp3",
+        "text": "Three winters ago, poachers were setting snares along a ridge where a mother ibex led her young each dawn. My team and I walked that ridge for nine nights in deep snow, removing every wire we found."
+      },
+      "story2": {
+        "file": "g18_story2.mp3",
+        "text": "On the tenth morning, we watched that mother cross the ridge with two young ones behind her, safe and unhurried. She paused and looked directly at us, as if she knew exactly what the nights had cost."
+      },
+      "story3": {
+        "file": "g18_story3.mp3",
+        "text": "People ask why I do this work for so little pay. I tell them some salaries are paid in mornings like that one. Protecting a wild thing that cannot thank you is its own kind of honour."
+      },
+      "farewell": {
+        "file": "g18_farewell.mp3",
+        "text": "Thank you for the tea and the quiet. May you always leave wild places wilder than you found them."
+      }
+    }
+  },
+  "g19": {
+    "name": "Dr Saima",
+    "voice_description": "archaeologist, intrigued and excited",
+    "lines": {
+      "greet": {
+        "file": "g19_greet.mp3",
+        "text": "Hello! I am Doctor Saima, an archaeologist. I spend my days digging up a city that is four thousand five hundred years old, so a midnight tea break feels very modern."
+      },
+      "tea_love": {
+        "file": "g19_tea_love.mp3",
+        "text": "Oh, this is wonderful. If the people of Mohenjo-daro had tea like this, their city would have lasted another thousand years."
+      },
+      "tea_ok": {
+        "file": "g19_tea_ok.mp3",
+        "text": "Thank you. After a day of dust and pottery shards, any warm cup feels like a discovery."
+      },
+      "story1": {
+        "file": "g19_story1.mp3",
+        "text": "At Mohenjo-daro, I once brushed soil from a tiny clay toy cart, small enough to sit in my palm. Some child played with it four thousand years ago, rolling it through streets we now walk in silence."
+      },
+      "story2": {
+        "file": "g19_story2.mp3",
+        "text": "Nearby we found a bead, polished and perfect, that someone had clearly treasured and lost. Two small things, a toy and a treasure, and suddenly that ancient city was not ruins at all. It was a home."
+      },
+      "story3": {
+        "file": "g19_story3.mp3",
+        "text": "That is why I dig slowly and speak gently about the past. Every shard was once held by hands like ours, with worries and jokes and favourite cups. History is not old. It is just people, earlier."
+      },
+      "farewell": {
+        "file": "g19_farewell.mp3",
+        "text": "Thank you for listening. May you always stay curious about the ground beneath your feet, and the hands that were here before."
+      }
+    }
+  },
+  "g20": {
+    "name": "Gulnaz",
+    "voice_description": "woman weaver, gentle and low",
+    "lines": {
+      "greet": {
+        "file": "g20_greet.mp3",
+        "text": "Salaam, friend. I am Gulnaz, a weaver. My hands spend all day with thread, so they are grateful tonight just to hold a warm cup."
+      },
+      "tea_love": {
+        "file": "g20_tea_love.mp3",
+        "text": "Mmm, soft and fragrant, like the first row of a new cloth. You have a gentle hand, and it shows."
+      },
+      "tea_ok": {
+        "file": "g20_tea_ok.mp3",
+        "text": "Thank you. A weaver knows that even plain thread has its place in the pattern."
+      },
+      "story1": {
+        "file": "g20_story1.mp3",
+        "text": "My grandmother taught me to weave on a loom older than both of us, and she hid one red thread in every cloth she made, always in a different place. She called it the heartbeat of the cloth."
+      },
+      "story2": {
+        "file": "g20_story2.mp3",
+        "text": "When she passed away, I wove her shawl into a blanket for my daughter, and I kept her red thread running through the middle. My daughter says she can feel her great-grandmother hugging her when she sleeps."
+      },
+      "story3": {
+        "file": "g20_story3.mp3",
+        "text": "Now I hide a red thread in everything I make, for strangers I will never meet. Somewhere, someone is warm tonight because of a woman they never knew. That is how love travels, quietly, thread by thread."
+      },
+      "farewell": {
+        "file": "g20_farewell.mp3",
+        "text": "May your life be woven with strong thread and kind colours. And may you always find the red thread someone hid for you."
+      }
+    }
+  },
+  "g21": {
+    "name": "Kareem",
+    "voice_description": "kite maker, caring mid-high",
+    "lines": {
+      "greet": {
+        "file": "g21_greet.mp3",
+        "text": "Salaam! I am Kareem, a kite maker from Lahore. My fingers are stained with colour, my pockets are full of string, and I would love some tea."
+      },
+      "tea_love": {
+        "file": "g21_tea_love.mp3",
+        "text": "Wah, this cup flies straight to the heart! Sweet and strong, like a kite catching the perfect wind."
+      },
+      "tea_ok": {
+        "file": "g21_tea_ok.mp3",
+        "text": "Thank you, friend. Even a kite needs a steady hand and a warm drink before it rises."
+      },
+      "story1": {
+        "file": "g21_story1.mp3",
+        "text": "Every spring, the rooftops of old Lahore fill with families flying kites, and the sky becomes a festival of colour. One year, a little girl on our roof lost her first kite to a gust of wind, and she cried like the sky had betrayed her."
+      },
+      "story2": {
+        "file": "g21_story2.mp3",
+        "text": "So every kite maker on the street gave her one of theirs, until she stood holding twenty kites, laughing through her tears. She flew them one by one all afternoon, and the whole neighbourhood cheered each launch."
+      },
+      "story3": {
+        "file": "g21_story3.mp3",
+        "text": "That is the secret of kites, my friend. They teach you to hold on and let go at the same time. Too tight and the string cuts, too loose and the wind decides. Life is exactly the same lesson, with better snacks."
+      },
+      "farewell": {
+        "file": "g21_farewell.mp3",
+        "text": "May your string be strong and your wind be kind. And when your kite falls, may twenty neighbours be waiting with another."
+      }
+    }
+  },
+  "g22": {
+    "name": "Mr Johnson",
+    "voice_description": "lost tourist, bewildered and questioning",
+    "lines": {
+      "greet": {
+        "file": "g22_greet.mp3",
+        "text": "Oh, hello! I am Mister Johnson, and I believe I am lost, although honestly, I have been lost so charmingly today that I am starting to enjoy it. Is tea possible?"
+      },
+      "tea_love": {
+        "file": "g22_tea_love.mp3",
+        "text": "Oh my word, this is extraordinary. I have had tea in many countries, but nobody warned me it could taste like hospitality itself."
+      },
+      "tea_ok": {
+        "file": "g22_tea_ok.mp3",
+        "text": "Thank you so much. Warm tea and a friendly face make being lost feel almost deliberate."
+      },
+      "story1": {
+        "file": "g22_story1.mp3",
+        "text": "This morning I took a bus I was certain was going to the museum, and instead it delivered me to a wedding in a village I cannot pronounce. Before I could explain, someone had put a garland around my neck and a plate in my hands."
+      },
+      "story2": {
+        "file": "g22_story2.mp3",
+        "text": "I danced, very badly, and an elderly gentleman taught me the steps with enormous patience. When I finally found a bus back, half the village walked me to the road, waving like I was family leaving home."
+      },
+      "story3": {
+        "file": "g22_story3.mp3",
+        "text": "I never did see that museum. But I saw something better, a whole village deciding a stranger was simply a friend they had not met yet. Getting lost, it turns out, is sometimes how you get found."
+      },
+      "farewell": {
+        "file": "g22_farewell.mp3",
+        "text": "Thank you for rescuing a lost man with tea. If I ever find that museum, I shall tell them the real exhibition was out here."
+      }
+    }
+  },
+  "g23": {
+    "name": "The Keeper",
+    "voice_description": "mysterious tall traveller, wise and calm",
+    "lines": {
+      "greet": {
+        "file": "g23_greet.mp3",
+        "text": "Good evening, keeper of this small light. I am only a traveller, though some call me the Keeper. I collect stories the way others collect coins, and yours called to me."
+      },
+      "tea_love": {
+        "file": "g23_tea_love.mp3",
+        "text": "Ah. You brew with attention, and attention is the rarest ingredient in any cup. This is well made."
+      },
+      "tea_ok": {
+        "file": "g23_tea_ok.mp3",
+        "text": "Thank you. Even a plain cup, offered honestly at midnight, carries more warmth than its steam."
+      },
+      "story1": {
+        "file": "g23_story1.mp3",
+        "text": "I have walked roads in many countries, and everywhere I find the same small places: a tea stall, a night bakery, a bench under one lamp. Places where strangers become briefly, beautifully, less strange."
+      },
+      "story2": {
+        "file": "g23_story2.mp3",
+        "text": "Once, in a desert town, I watched a stall owner refuse payment from a weeping traveller, saying only, your story was the price, and it was enough. That traveller returned years later, prosperous, and rebuilt the whole stall."
+      },
+      "story3": {
+        "file": "g23_story3.mp3",
+        "text": "So guard this place, friend. Empires are remembered in books, but kindness is remembered in people, and people carry it further than any road. Every cup you pour is a lantern you hand to the dark."
+      },
+      "farewell": {
+        "file": "g23_farewell.mp3",
+        "text": "I leave you no coin, only this: the night is long, but it is never empty. Keep your light on. Someone is walking toward it now."
+      }
+    }
+  },
+  "g24": {
+    "name": "Stranger at Dawn",
+    "voice_description": "soft ageless stranger, soothing and polished",
+    "lines": {
+      "greet": {
+        "file": "g24_greet.mp3",
+        "text": "Good morning, almost. I am only a stranger passing at dawn, but your light was the last one burning, and it seemed a shame to pass it by."
+      },
+      "tea_love": {
+        "file": "g24_tea_love.mp3",
+        "text": "Oh, how lovely. A final cup before sunrise, made with such care. I shall remember this taste on roads you will never see."
+      },
+      "tea_ok": {
+        "file": "g24_tea_ok.mp3",
+        "text": "Thank you. At dawn, even a simple cup feels like a small ceremony, and I am honoured to share it."
+      },
+      "story1": {
+        "file": "g24_story1.mp3",
+        "text": "I have watched dawn from mountains, from deserts, from the deck of a slow boat, and it is never the same twice. The light arrives like a guest who knows the house well, touching each thing gently, in turn."
+      },
+      "story2": {
+        "file": "g24_story2.mp3",
+        "text": "Once, an old woman beside me at sunrise said she greeted the dawn every day because it proved the world had decided to continue. She had survived much, and still she set out two cups, one for herself, one for hope."
+      },
+      "story3": {
+        "file": "g24_story3.mp3",
+        "text": "I think of her whenever the sky pales. Perhaps that is all any of us are doing, setting out an extra cup for hope, and keeping a light on until it arrives. You have done that beautifully tonight."
+      },
+      "farewell": {
+        "file": "g24_farewell.mp3",
+        "text": "The sun is coming, and I must go with it. Thank you for the tea, the light, and the story. May your dawns always find you ready."
+      }
+    }
+  },
+  "owner_chacha": {
+    "name": "Chacha",
+    "voice_description": "kind older dhaba owner man",
+    "lines": {
+      "welcome": {
+        "file": "owner_chacha_welcome.mp3",
+        "text": "Welcome, welcome! Come in from the dark, traveller. The fire is warm, the kettle is singing, and there is always a place for you at Chacha's dhaba."
+      },
+      "tea": {
+        "file": "owner_chacha_tea.mp3",
+        "text": "Here, drink this slowly. Tea rushed is tea wasted, and stories rushed are worse. Tell me, where has the road brought you from tonight?"
+      },
+      "dawn": {
+        "file": "owner_chacha_dawn.mp3",
+        "text": "Look at that sky, eh? We made it through another night together. Go safely now, and remember, this light will be burning when you return."
+      },
+      "cat": {
+        "file": "owner_chacha_cat.mp3",
+        "text": "Psst, little one. Come here, come here. There is warm milk for you by the stove, and nobody will chase you away. You live here too, my small friend."
+      }
+    }
+  },
+  "owner_baji": {
+    "name": "Baji",
+    "voice_description": "kind older dhaba owner woman, deep and warm",
+    "lines": {
+      "welcome": {
+        "file": "owner_baji_welcome.mp3",
+        "text": "Assalam-o-alaikum, beta, come in, come in. Sit near the fire and warm your hands. Baji will make you tea, and the night will feel smaller."
+      },
+      "tea": {
+        "file": "owner_baji_tea.mp3",
+        "text": "Here is your cup, made with love and a little extra ginger. Drink, and tell me everything. At my dhaba, nobody carries a story alone."
+      },
+      "dawn": {
+        "file": "owner_baji_dawn.mp3",
+        "text": "The sun is rising, my child, and you have listened so well tonight. Go with my blessings, and come back whenever the road feels long."
+      },
+      "cat": {
+        "file": "owner_baji_cat.mp3",
+        "text": "Come, little cat, come. Baji has kept warm milk for you, just like always. Sit by the stove, my darling, you are family here."
+      }
+    }
+  }
+}
